@@ -95,14 +95,15 @@ export const projects = [
     imageAlt: "Car Market Place logo",
   },
   {
-    title: "Northwind HQ",
-    category: "B2B Brand Refresh",
-    result: "42% faster pipeline",
-    summary: "New positioning and messaging system aligned sales and marketing.",
-    tags: ["Brand strategy", "GTM", "ABM"],
-    image: "/portfolio/northwind-hq.svg",
-    imageDark: "/portfolio/northwind-hq-dark.svg",
-    imageAlt: "Lifestyle brand workshop with moodboards and color swatches",
+    title: "StaySphere",
+    category: "Real Estate & Rentals",
+    result: "Smarter stays",
+    summary:
+      "StaySphere brings real estate, Airbnb-style hosting, and flexible rentals together in a polished platform for guests, hosts, and property owners.",
+    tags: ["Real estate", "Airbnb", "Rentals"],
+    image: "/portfolio/staysphere-icon-only.png",
+    imageDark: "/portfolio/staysphere-icon-only.png",
+    imageAlt: "StaySphere icon",
   },
   {
     title: "Pulse Analytics",
