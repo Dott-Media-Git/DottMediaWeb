@@ -106,14 +106,15 @@ export const projects = [
     imageAlt: "StaySphere icon",
   },
   {
-    title: "Pulse Analytics",
-    category: "Data Visualization Suite",
-    result: "Live ops visibility",
-    summary: "Unified product data into a real-time insight command center.",
-    tags: ["Dashboards", "Product analytics", "Ops"],
-    image: "/portfolio/pulse-analytics.svg",
-    imageDark: "/portfolio/pulse-analytics-dark.svg",
-    imageAlt: "Operations team reviewing live analytics in a workspace",
+    title: "Gamers4Life",
+    category: "Video Game Store",
+    result: "Built for players",
+    summary:
+      "Gamers4Life is a bold gaming destination for players to discover video games, accessories, and essentials built around the culture of play.",
+    tags: ["Video games", "Gaming gear", "Player community"],
+    image: "/portfolio/gamers4life-logo.jpeg",
+    imageDark: "/portfolio/gamers4life-logo.jpeg",
+    imageAlt: "Gamers4Life logo",
   },
   {
     title: "Vertex Launch",
