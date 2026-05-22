@@ -84,14 +84,15 @@ export const projects = [
     imageAlt: "Bwinbet logo",
   },
   {
-    title: "Aurora Commerce",
-    category: "E-commerce Automation",
-    result: "28% conversion lift",
-    summary: "Rebuilt lifecycle flows and personalization to unlock repeat purchases.",
-    tags: ["Lifecycle", "Shopify", "AI segmentation"],
-    image: "/portfolio/aurora-commerce.svg",
-    imageDark: "/portfolio/aurora-commerce-dark.svg",
-    imageAlt: "Lifestyle scene of a commerce team reviewing online orders",
+    title: "Car Market Place",
+    category: "Automotive Marketplace",
+    result: "Cars, parts, and rentals",
+    summary:
+      "Car Market Place makes mobility easier with a trusted destination for quality cars, reliable spare parts, and flexible car rentals.",
+    tags: ["Car sales", "Spare parts", "Car rentals"],
+    image: "/portfolio/car-market-place.png",
+    imageDark: "/portfolio/car-market-place.png",
+    imageAlt: "Car Market Place logo",
   },
   {
     title: "Northwind HQ",
