@@ -78,8 +78,8 @@ const seoData = {
     keywords: DEFAULT_KEYWORDS,
   },
   privacy: {
-    title: "Privacy Policy | Dott-Media",
-    description: "Privacy policy for Dott-Media and its digital services.",
+    title: "Dott-Media Privacy Policy | Dotti",
+    description: "Privacy Policy for Dotti, Dott-Media's social media management app, and related digital services.",
     canonical: `${BASE_URL}/privacy-policy`,
     image: OG_IMAGE,
     imageAlt: OG_IMAGE_ALT,
@@ -87,8 +87,8 @@ const seoData = {
     keywords: DEFAULT_KEYWORDS,
   },
   terms: {
-    title: "Terms & Conditions | Dott-Media",
-    description: "Terms and conditions for Dott-Media services.",
+    title: "Dott-Media Terms of Service | Dotti",
+    description: "Terms of Service for Dotti, Dott-Media's social media management app, and related digital services.",
     canonical: `${BASE_URL}/terms`,
     image: OG_IMAGE,
     imageAlt: OG_IMAGE_ALT,

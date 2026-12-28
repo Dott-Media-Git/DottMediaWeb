@@ -9,25 +9,26 @@ const sections = [
   {
     title: "Overview",
     body: [
-      "Dott-Media is an AI-powered digital solutions company. This Privacy Policy explains how we collect, use, and protect information when you engage with our website, services, and communications.",
+      "This Privacy Policy explains how Dott-Media collects, uses, stores, and protects information when you use Dotti, our social media management app. Dotti helps businesses create, schedule, publish, analyze, and manage content and communications across connected social platforms.",
     ],
   },
   {
     title: "Information we collect",
     body: [
-      "We collect information you provide directly and data gathered automatically when you use our site.",
+      "When you use Dotti, we collect information you provide, data needed to operate your account and business workspace, and information returned by social platforms when you authorize a connection.",
     ],
     list: [
       "Contact details such as name, email, phone, and company.",
-      "Project details you share with us in forms, calls, or emails.",
-      "Website usage data such as IP address, device, browser, and pages visited.",
-      "Cookies and similar technologies used for analytics and performance.",
+      "Business profile, content, prompts, media, schedules, and messages you submit to Dotti.",
+      "Connected social account identifiers, the permissions you approve, and related publishing or performance data.",
+      "Website and app usage data such as device, browser, and pages or features visited.",
+      "Cookies and similar technologies used for security, analytics, and performance.",
     ],
   },
   {
     title: "How we use information",
     body: [
-      "We use information to deliver our services, improve performance, and communicate with you.",
+      "Dott-Media uses information to provide and secure Dotti, carry out actions you request, support connected social features, improve the app, and communicate important service information.",
     ],
     list: [
       "Respond to inquiries and manage client relationships.",
@@ -39,7 +40,7 @@ const sections = [
   {
     title: "AI and automation",
     body: [
-      "We use AI tools to support research, content generation, and process automation. We do not use client confidential data to train public AI models. When AI is used, we apply human review and governance.",
+      "Dotti may send prompts, selected business context, and content to AI and infrastructure providers to generate the output or perform the workflow you request. Review generated content before publishing it. We do not use client confidential data to train public AI models.",
     ],
   },
   {
@@ -104,16 +105,16 @@ const Privacy = () => {
       <section className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div className="space-y-5">
-            <span className={badgeStyle}>Privacy Policy</span>
+            <span className={badgeStyle}>Dotti by Dott-Media</span>
             <h1 className="text-4xl font-semibold text-slate-900 dark:text-white md:text-5xl">
-              Privacy and data protection at Dott-Media
+              Dott-Media Privacy Policy for Dotti
             </h1>
             <p className="text-lg text-slate-700 dark:text-white/70">
-              Last updated: September 1, 2025
+              Last updated: December 28, 2026
             </p>
             <p className="max-w-2xl text-slate-700 dark:text-white/70">
-              We respect your data and are committed to transparency. This policy outlines how we
-              handle information across our AI-powered digital services.
+              This policy describes how Dott-Media handles information through Dotti, our app for
+              social content, publishing, analytics, and connected business accounts.
             </p>
           </div>
           <motion.div

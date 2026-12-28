@@ -9,13 +9,13 @@ const sections = [
   {
     title: "Agreement to terms",
     body: [
-      "By accessing or using Dott-Media services, you agree to these Terms and Conditions. If you do not agree, please do not use our services.",
+      "These Terms of Service govern your access to and use of Dotti, the social media management app operated by Dott-Media. Dotti helps businesses create, schedule, publish, and review content and manage connected social channels. By using Dotti, you agree to these Terms. If you do not agree, do not use the app.",
     ],
   },
   {
     title: "Services",
     body: [
-      "Dott-Media provides AI-powered digital solutions including strategy, branding, marketing, automation, and development. Specific deliverables and timelines are defined in a statement of work or proposal.",
+      "Dotti provides tools for AI-assisted content creation, social account connections, publishing, scheduling, analytics, messaging, and business workflows. Features depend on your plan, the permissions you grant, and the availability and rules of connected platforms. Other Dott-Media work is defined in a separate proposal or statement of work.",
     ],
   },
   {
@@ -45,7 +45,7 @@ const sections = [
   {
     title: "AI and third-party tools",
     body: [
-      "We use AI and third-party platforms to accelerate delivery. We maintain human review and apply safeguards to protect sensitive information.",
+      "Dotti may use AI and third-party providers to generate requested content and operate the app. You are responsible for reviewing AI output before publishing it. Social platforms independently control their APIs, permissions, policies, and service availability.",
     ],
   },
   {
@@ -85,16 +85,16 @@ const Terms = () => {
       <section className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-24">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div className="space-y-5">
-            <span className={badgeStyle}>Terms and Conditions</span>
+            <span className={badgeStyle}>Dotti by Dott-Media</span>
             <h1 className="text-4xl font-semibold text-slate-900 dark:text-white md:text-5xl">
-              Terms that keep partnerships clear and productive
+              Dott-Media Terms of Service for Dotti
             </h1>
             <p className="text-lg text-slate-700 dark:text-white/70">
-              Last updated: September 1, 2025
+              Last updated: December 28, 2026
             </p>
             <p className="max-w-2xl text-slate-700 dark:text-white/70">
-              These terms describe how we work together. For specific engagements, your proposal or
-              statement of work will provide detailed deliverables.
+              These Terms apply to Dotti, Dott-Media's social media management app for creating,
+              scheduling, publishing, and managing business content and connected social accounts.
             </p>
           </div>
           <motion.div
